@@ -1,0 +1,14 @@
+target/
+.git/
+.idea/
+.vscode/
+*.iml
+
+clients.db
+version.json
+routermanager-*.jar
+routermanager.zip
+routermanager-install.exe
+logs/
+rm_old_versions/
+update_old_versions/

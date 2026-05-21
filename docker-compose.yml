@@ -1,0 +1,11 @@
+services:
+  routermanagerupdate:
+    build: .
+    container_name: routermanagerupdate
+    restart: unless-stopped
+    ports:
+      - "5050:5050"
+    volumes:
+      #IA: version.json, jars publicados e clients.db permanecem no host para sobreviver ao container.
+      - /opt/routermanagerupdate/data:/app/data
+    working_dir: /app/data
